@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.1 (2026-03-12)
+
+Metadata-only maintenance release.
+
+### Changes
+
+- Clarified public package metadata for closed-source distribution
+- Removed misleading public `repository` links from npm package metadata
+- Added public `Releases` and `Changelog` links to PyPI package metadata
+- Added landing-page README and changelog to the public release repository
+
 ## 1.0.0 (2026-03-06)
 
 Initial production release.

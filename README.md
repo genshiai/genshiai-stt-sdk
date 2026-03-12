@@ -74,7 +74,7 @@ GitHub Releases on this repository contain:
 
 Latest release:
 
-- `v1.0.0`: https://github.com/genshiai/genshiai-stt-sdk/releases/tag/v1.0.0
+- `v1.0.1`: https://github.com/genshiai/genshiai-stt-sdk/releases/tag/v1.0.1
 
 ## Changelog
 
